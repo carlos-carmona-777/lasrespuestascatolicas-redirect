@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "https://losareopagos.com/privacidad-respuestas-catolicas/", "permanent": true },
+    { "source": "/(.*)", "destination": "https://losareopagos.com/privacidad-respuestas-catolicas/", "permanent": true }
+  ]
+}
